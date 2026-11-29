@@ -1,11 +1,3 @@
-This repository holds the two documents that define the skill: `SKILL.md`
-(the contract, the four checks and their thresholds) and this README. The runnable
-tree — `scripts/note.py`, `scripts/pcard/`, `references/`, `examples/` — ships with
-the submission bundle; its layout is listed under **Layout** below and every command
-in **Quick start** runs against it.
-
----
-
 # 文献总结与结构化笔记 — a section-aligned paper card that can be checked
 
 **Challenge:** `product-arena-06-6d8cf72b` — 阅读10｜文献总结与结构化笔记
@@ -129,10 +121,8 @@ Full list: [`references/limitations.md`](references/limitations.md).
 
 Public: <https://github.com/2168858778-code/paper-notes-skill>
 
-`README.md` and `SKILL.md` are readable without logging in — that is where the
-reviewer should start. The runnable tree is submitted with the attempt bundle and
-is not mirrored here, because a browser file upload flattens directories and the
-archive was rejected by this network.
+`README.md`, `SKILL.md` and `submission.zip` (the byte-identical tree). A browser
+file upload flattens directories, so the archive carries the runnable tree.
 
 ## Change log
 

@@ -1,0 +1,129 @@
+{
+ "schema": "pcard-notes/1.0",
+ "case_id": "demo",
+ "card": {
+  "research_question": [
+   {
+    "text": "能否在不使用控温腔体的条件下，用两点标定补偿压阻式悬臂梁的热漂移",
+    "anchors": ["u0003"],
+    "status": "reported",
+    "quote": "We ask whether the drift can be compensated with a two-point calibration without a temperature-controlled enclosure."
+   }
+  ],
+  "data": [
+   {
+    "text": "三个压阻式悬臂梁；12 个样品、跨 30 天；每点静置 20 min 后记录",
+    "anchors": ["u0007"],
+    "status": "reported",
+    "quote": "The data comprise 12 samples over 30 days, each recorded after a 20 min settling period."
+   }
+  ],
+  "method": [
+   {
+    "text": "在 298 K 下将腔温以 0.5 K/min 从 280 K 升到 340 K，一阶拟合求漂移系数，并在两端点做两点校正",
+    "anchors": ["u0007"],
+    "status": "reported"
+   }
+  ],
+  "conditions": [
+   {
+    "text": "校正仅在温度变化单调时稳定；升温方向反转时残差增大一倍",
+    "anchors": ["u0009"],
+    "status": "reported"
+   },
+   {
+    "text": "结果限定在 280 K 至 340 K 的测试区间内",
+    "anchors": ["u0009"],
+    "status": "reported",
+    "quote": "The drift coefficient does not exceed 0.8 %/K in the tested range"
+   }
+  ],
+  "findings": [
+   {
+    "text": "漂移系数在测试区间内不超过 0.8 %/K；298 K 下两点校正后残差 3.2 mV；器件之间差异小于 4 %",
+    "anchors": ["u0009"],
+    "status": "reported",
+    "quote": "The drift coefficient does not exceed 0.8 %/K in the tested range, and the residual after two-point correction reaches 3.2 mV at 298 K."
+   }
+  ],
+  "limitations": [
+   {
+    "text": "模型未包含滞回，因此不能外推到循环温度工况",
+    "anchors": ["u0011"],
+    "status": "reported",
+    "quote": "The model does not capture hysteresis, and it therefore cannot be extrapolated to a cyclic temperature profile."
+   },
+   {
+    "text": "后续需测试循环温度工况与更长的静置时间",
+    "anchors": ["u0011"],
+    "status": "reported"
+   }
+  ],
+  "contributions": [
+   {
+    "text": "给出无稳定腔体条件下、短时运行可用的两点热漂移校正方案",
+    "anchors": ["u0011"],
+    "status": "inferred"
+   }
+  ],
+  "scope": [
+   {
+    "text": "适用于 280–340 K、短时、非稳定腔体的校准场景",
+    "anchors": ["u0005", "u0009"],
+    "status": "inferred"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "number": null,
+   "title": "Abstract",
+   "page": 1,
+   "block_id": "b4",
+   "purpose": "提出问题并给出核心结论",
+   "method": "",
+   "result": "漂移系数不超过 0.8 %/K；298 K 下残差 3.2 mV",
+   "anchors": ["u0003"]
+  },
+  {
+   "number": "1",
+   "title": "Introduction",
+   "page": 1,
+   "block_id": "b5",
+   "purpose": "指出既有工作在稳定腔体假设下的偏差，据此提出研究问题",
+   "method": "",
+   "result": "",
+   "anchors": ["u0005"]
+  },
+  {
+   "number": "2",
+   "title": "Method",
+   "page": 1,
+   "block_id": "b7",
+   "purpose": "说明测量与校正流程",
+   "method": "298 K 下 280–340 K 线性升温 0.5 K/min，一阶拟合，端点两点校正",
+   "result": "",
+   "anchors": ["u0007"]
+  },
+  {
+   "number": "3",
+   "title": "Results",
+   "page": 1,
+   "block_id": "b9",
+   "purpose": "报告漂移系数、校正后残差与单调性条件",
+   "method": "",
+   "result": "不超过 0.8 %/K；残差 3.2 mV；器件间差异小于 4 %；反向升温时残差翻倍",
+   "anchors": ["u0009"]
+  },
+  {
+   "number": "4",
+   "title": "Conclusion",
+   "page": 1,
+   "block_id": "b10",
+   "purpose": "总结适用条件与未覆盖的情形",
+   "method": "",
+   "result": "短时非稳定腔体可用；不能外推到循环工况",
+   "anchors": ["u0011"]
+  }
+ ]
+}
